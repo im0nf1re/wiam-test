@@ -1,0 +1,22 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Composer
+/vendor/
+composer.lock
+
+# Yii2
+/web/assets/
+/runtime/
+/config/params-local.php
+/config/db-local.php
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
