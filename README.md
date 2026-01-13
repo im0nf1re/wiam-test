@@ -19,7 +19,7 @@ API для подачи и обработки заявок на займ, раз
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <repository-url>
+git clone https://github.com/im0nf1re/wiam-test.git
 cd wiam-test
 ```
 
